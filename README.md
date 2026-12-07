@@ -1,4 +1,4 @@
-# Infax AI — Advanced RAG-Based Document Chatbot (Google Gemini)
+# Infax AI — Advanced RAG-Based Document Chatbot
 
 A full-stack, production-quality Retrieval-Augmented Generation (RAG) Document Chatbot powered by **Google Gemini** (`gemini-3.5-flash-lite` and `gemini-embedding-001`), **ChromaDB**, **LangChain**, **Flask**, **SQLAlchemy (SQLite)**, and **React + Vite + Tailwind CSS**.
 
