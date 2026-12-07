@@ -1,61 +1,104 @@
+```html
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Infax AI by Vishnu — Precision RAG Document Intelligence</title>
+
+    <!-- Primary SEO -->
+    <title>Infax AI — Precision Document Intelligence</title>
+
     <meta
       name="description"
-      content="Infax AI by Vishnu (vishnu-tech06) — Advanced RAG document intelligence workspace powered by Google Gemini. Upload PDF, DOCX, and TXT files for grounded Q&A, page citations, summaries, quizzes, and comparisons."
+      content="Infax AI is an advanced RAG document intelligence workspace powered by Google Gemini. Upload PDF, DOCX, and TXT documents for grounded AI answers, page citations, summaries, quizzes, and comparisons."
     />
+
     <meta
       name="keywords"
-      content="Infax AI, Vishnu, vishnu-tech06, Gemini RAG Chatbot, AI Document Assistant, PDF Q&A, ChromaDB, LangChain, React, Flask"
+      content="Infax AI, RAG Chatbot, AI Document Assistant, Gemini AI, PDF Chatbot, Document Intelligence, ChromaDB, Vector Database, Semantic Search"
     />
+
     <meta name="author" content="Vishnu" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#07090E" />
 
-    <!-- Canonical & Author Identity (replace https://your-domain.com after deploying) -->
-    <link rel="canonical" href="https://your-domain.com/" />
-    <link rel="author" href="https://github.com/vishnu-tech06" />
-    <!-- <meta name="google-site-verification" content="PASTE_YOUR_GOOGLE_VERIFICATION_TOKEN_HERE" /> -->
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://infax.vercel.app/" />
 
-    <!-- Open Graph / Social Sharing -->
+    <!-- Author -->
+    <link rel="author" href="https://github.com/vishnu-tech06" />
+
+    <!-- INFAX CUSTOM FAVICON -->
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg?v=3"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicon-32x32.png?v=3"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/apple-touch-icon.png"
+    />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Infax AI" />
-    <meta property="og:title" content="Infax AI by Vishnu — Precision RAG Document Intelligence" />
+    <meta
+      property="og:title"
+      content="Infax AI — Precision Document Intelligence"
+    />
     <meta
       property="og:description"
-      content="Built by Vishnu (github.com/vishnu-tech06/infax). Upload PDF, DOCX, and TXT files for grounded AI Q&A with exact page citations, summaries, quizzes, and comparisons."
+      content="Chat with your documents using advanced RAG technology powered by Google Gemini. Get accurate answers with source citations."
     />
-    <meta property="og:url" content="https://your-domain.com/" />
+    <meta property="og:url" content="https://infax.vercel.app/" />
     <meta property="og:image" content="/infax-hero.jpg" />
-    <meta property="og:image:alt" content="Infax AI sculptural glass and champagne-gold logo" />
+    <meta
+      property="og:image:alt"
+      content="Infax AI document intelligence platform"
+    />
 
-    <!-- Twitter Card -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Infax AI by Vishnu — Precision RAG Document Intelligence" />
+    <meta
+      name="twitter:title"
+      content="Infax AI — Precision Document Intelligence"
+    />
     <meta
       name="twitter:description"
-      content="Built by Vishnu. Upload PDF, DOCX, and TXT files for grounded Gemini AI Q&A, page citations, summaries, quizzes, and comparisons."
+      content="An intelligent RAG document chatbot powered by Google Gemini."
     />
     <meta name="twitter:image" content="/infax-hero.jpg" />
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preload" as="image" href="/infax-hero.jpg" fetchpriority="high" />
+    <!-- Preload Hero Image -->
+    <link
+      rel="preload"
+      as="image"
+      href="/infax-hero.jpg"
+      fetchpriority="high"
+    />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
       media="print"
       onload="this.media='all'"
     />
+
     <noscript>
       <link
         rel="stylesheet"
@@ -63,7 +106,7 @@
       />
     </noscript>
 
-    <!-- Structured Data for Google Search (SoftwareApplication + Author Profile) -->
+    <!-- Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -71,28 +114,32 @@
         "name": "Infax AI",
         "applicationCategory": "ProductivityApplication",
         "operatingSystem": "Web",
-        "description": "RAG document intelligence workspace by Vishnu powered by Google Gemini for grounded Q&A, page citations, summaries, quizzes, and document comparisons.",
+        "description": "AI-powered RAG document intelligence platform using Google Gemini.",
+        "url": "https://infax.vercel.app/",
         "codeRepository": "https://github.com/vishnu-tech06/infax",
         "featureList": [
-          "PDF, DOCX, and TXT document ingestion",
-          "Semantic search with ChromaDB and Gemini embeddings",
-          "Streaming grounded answers with page citations",
-          "Document summarization, MCQs, and two-document comparison"
+          "PDF, DOCX and TXT document ingestion",
+          "Semantic search using ChromaDB",
+          "Google Gemini AI integration",
+          "Grounded AI answers",
+          "Source citations",
+          "Document summarization",
+          "Quiz generation",
+          "Document comparison"
         ],
         "author": {
           "@type": "Person",
           "name": "Vishnu",
-          "url": "https://github.com/vishnu-tech06",
-          "sameAs": [
-            "https://github.com/vishnu-tech06",
-            "https://github.com/vishnu-tech06/infax"
-          ]
+          "url": "https://github.com/vishnu-tech06"
         }
       }
     </script>
   </head>
+
   <body class="antialiased">
     <div id="root"></div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+```
