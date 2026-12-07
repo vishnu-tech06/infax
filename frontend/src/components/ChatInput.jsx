@@ -106,7 +106,19 @@ export default function ChatInput({
 
         <footer className="mt-2 flex flex-wrap items-center justify-between gap-2 px-3 text-[11px] font-medium text-faint">
           <span>{scopeHint}</span>
-          <span>© 2026 Vishnu V · All rights reserved.</span>
+          <span className="inline-flex items-center gap-2">
+            <span>© 2026 Vishnu</span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://github.com/vishnu-tech06/infax"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink/80 hover:text-accent-ink underline underline-offset-2 transition"
+              aria-label="Infax AI GitHub repository by Vishnu"
+            >
+              GitHub
+            </a>
+          </span>
         </footer>
       </form>
     </div>

@@ -194,8 +194,18 @@ export default function ApiKeyGate({ initialStatus, onVerified, theme, onToggleT
               <code className="font-mono text-ink">gemini-embedding-001</code>.
             </span>
           </div>
-          <footer className="pt-2 text-center font-mono text-[10px] tracking-wider text-faint">
-            © 2026 Vishnu V. All rights reserved.
+          <footer className="pt-2 flex items-center justify-center gap-2 font-mono text-[10px] tracking-wider text-faint">
+            <span>© 2026 Vishnu</span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://github.com/vishnu-tech06/infax"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent-ink hover:underline"
+              aria-label="Infax AI GitHub repository"
+            >
+              GitHub
+            </a>
           </footer>
         </div>
       </InteractiveCard>

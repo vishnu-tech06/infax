@@ -307,8 +307,17 @@ export default function Settings({ onBack, onSettingsUpdated, maskedKey, onDisco
           </div>
         </form>
 
-        <footer className="pb-4 text-center font-mono text-[11px] text-faint">
-          © 2026 Vishnu V · Infax AI. All rights reserved.
+        <footer className="pb-4 flex items-center justify-center gap-2 font-mono text-[11px] text-faint">
+          <span>© 2026 Vishnu · Infax AI</span>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://github.com/vishnu-tech06/infax"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent-ink hover:underline"
+          >
+            github.com/vishnu-tech06/infax
+          </a>
         </footer>
       </div>
     </div>

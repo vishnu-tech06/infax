@@ -6,6 +6,7 @@ import {
   RiDownload2Line,
   RiEqualizerLine,
   RiFolderCloudLine,
+  RiGithubFill,
   RiMoonClearLine,
   RiSidebarFoldLine,
   RiSidebarUnfoldLine,
@@ -227,8 +228,19 @@ export default function Sidebar({
             )}
           </button>
         </div>
-        <div className="text-center font-mono text-[10px] tracking-wider text-faint">
-          © 2026 Vishnu V · Infax AI
+        <div className="flex items-center justify-between px-1 font-mono text-[10px] tracking-wider text-faint">
+          <span>© 2026 Vishnu</span>
+          <a
+            href="https://github.com/vishnu-tech06/infax"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-muted hover:text-ink transition"
+            aria-label="Infax AI on GitHub"
+            title="View Infax on GitHub"
+          >
+            <RiGithubFill className="h-3.5 w-3.5" />
+            <span>GitHub</span>
+          </a>
         </div>
       </div>
     </div>
