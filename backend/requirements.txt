@@ -1,0 +1,13 @@
+flask>=3.0.3
+flask-cors>=5.0.0
+python-dotenv>=1.0.1
+google-genai>=1.0.0
+langchain>=0.3.0
+langchain-text-splitters>=0.3.0
+chromadb>=0.5.20
+pymupdf>=1.24.10
+python-docx>=1.1.2
+sqlalchemy>=2.0.35,<2.1.0
+werkzeug>=3.0.4
+gunicorn>=22.0.0
+pytest>=8.3.0
